@@ -1,5 +1,5 @@
 ARG DEBIAN_BASE_IMAGE=debian:13.7-slim@sha256:a99cfc517144bc59b1978475ec53b46ecabec7e43635402ee5b77cc54cd1b20a
-ARG DNS_HEALTHCHECK_IMAGE=registry.gitlab.com/joern_schonhoff/dns-healthcheck:v0.1.10@sha256:7647e8b92ac106e771f8fdf6444b444441ca8b3e788d43a68a633f07ca20b28c
+ARG DNS_HEALTHCHECK_IMAGE=registry.gitlab.com/joern_schonhoff/dns-healthcheck:v0.1.12@sha256:b5e01b8f558d18c20fddff2a2420220ed19546cb29023e2cae3e0aa47fd45655
 
 # Pull dns-healthcheck into a named stage so it can be referenced in COPY --from
 # (ARG substitution is not supported in COPY --from, only in FROM)
