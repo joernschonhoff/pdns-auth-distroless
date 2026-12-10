@@ -1,6 +1,6 @@
 ARG DEBIAN_BASE_IMAGE=debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 ARG DISTROLESS_IMAGE=gcr.io/distroless/base-debian13@sha256:f2df8702d4dcc45ce76df6cbc14ad1975fcf88a04bd0e8947b6194264f9ab75e
-ARG DNS_HEALTHCHECK_IMAGE=registry.gitlab.com/joern_schonhoff/dns-healthcheck:v0.1.10@sha256:7647e8b92ac106e771f8fdf6444b444441ca8b3e788d43a68a633f07ca20b28c
+ARG DNS_HEALTHCHECK_IMAGE=registry.gitlab.com/joern_schonhoff/dns-healthcheck:v0.1.12@sha256:b5e01b8f558d18c20fddff2a2420220ed19546cb29023e2cae3e0aa47fd45655
 
 # Pull distroless base into a named stage so it can be referenced in COPY --from
 # (ARG substitution is not supported in COPY --from, only in FROM)
